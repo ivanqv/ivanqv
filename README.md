@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hola, soy Iván Quintas
 
-<!--
-**ivanqv/ivanqv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Socio técnico white-label para agencias. Desarrollo web, SEO técnico y automatización con n8n, desde Madrid.
 
-Here are some ideas to get you started:
+**Productos propios**
+- [seenAI](https://seenai.io): mide si las IA mencionan y citan tu marca
+- [ForjaCMS](https://forjacms.com): CMS para webs estáticas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Código abierto**
+- [Forja WP Audit](https://github.com/ivanqv/Forja-WP-Audit): imágenes duplicadas o rotas en WordPress
+- [Forja Secrets Audit](https://github.com/ivanqv/Forja-Secrets-Audit): claves filtradas en proyectos hechos con IA
+
+¿Tienes una agencia? [Envíame el brief](https://iqvmedia.com/contacto/) y recibes el presupuesto en 48 h laborables.
