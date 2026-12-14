@@ -14,7 +14,11 @@ La IA hace de junior rápido; yo hago de senior: reviso, decido y respondo del r
 - [ForjaCMS](https://forjacms.com "ForjaCMS"): CMS para webs estáticas.
 - [Maquetum](https://maquetum.com "Maquetum"): informes para clientes de agencia, listos para enviar.
 
+**Informes de ejemplo**
+- [Informes de IA para clientes de agencia](https://seenai.io/informes-ia-para-clientes): qué incluye y cómo se entrega con la marca de tu agencia.
 
+**Con quién trabajo**
+- [Koinet Digital](https://koinetdigital.com), mi agencia partner. Entrega a sus clientes informes de visibilidad en IA hechos con seenAI.
 
 **Cómo trabajar conmigo**
 - ¿Tienes una agencia? [Envíame el brief](https://iqvmedia.com/contacto/ "Envíame el brief") y te mando el presupuesto en 48 h laborables.
