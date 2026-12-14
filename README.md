@@ -5,14 +5,15 @@ Desarrollador desde 2001. Ayudo a agencias y equipos a meter la IA en su trabajo
 La IA hace de junior rápido; yo hago de senior: reviso, decido y respondo del resultado.
 
 **IA aplicada (código abierto)**
-- [claude-harness-iqvmedia](https://github.com/ivanqv/claude-harness-iqvmedia): plugin para Claude Code. Reduce el contexto fijo por sesión entre un 55 y un 76 % en proyectos reales, verifica al terminar y bloquea secretos.
-- [Forja Secrets Audit](https://github.com/ivanqv/Forja-Secrets-Audit): encuentra claves filtradas en proyectos hechos con IA, en el repo y en la web publicada.
-- [Forja WP Audit](https://github.com/ivanqv/Forja-WP-Audit): detecta imágenes duplicadas o rotas en WordPress.
+- [claude-harness-iqvmedia](https://github.com/ivanqv/claude-harness-iqvmedia "IA aplicada claude-harness-iqvmedia"): plugin para Claude Code. Reduce el contexto fijo por sesión entre un 55 y un 76 % en proyectos reales, verifica al terminar y bloquea secretos.
+- [Forja Secrets Audit](https://github.com/ivanqv/Forja-Secrets-Audit "IA aplicada Forja Secrets Audit"): encuentra claves filtradas en proyectos hechos con IA, en el repo y en la web publicada.
+- [Forja WP Audit](https://github.com/ivanqv/Forja-WP-Audit "IA aplicada Forja WP Audit"): detecta imágenes duplicadas o rotas en WordPress.
 
 **Productos propios**
-- [seenAI](https://seenai.io): mide si las IA mencionan y citan tu marca.
-- [Maquetum](https://maquetum.com): informes para clientes de agencia, listos para enviar.
-- [ForjaCMS](https://forjacms.com): CMS para webs estáticas.
+- [seenAI](https://seenai.io "seenAI"): mide si las IA mencionan y citan tu marca.
+- [ForjaCMS](https://forjacms.com "ForjaCMS"): CMS para webs estáticas.
+- [Maquetum](https://maquetum.com "Maquetum"): informes para clientes de agencia, listos para enviar.
+
 
 
 **Cómo trabajar conmigo**
