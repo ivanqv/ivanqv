@@ -16,7 +16,7 @@ La IA hace de junior rápido; yo hago de senior: reviso, decido y respondo del r
 
 
 **Cómo trabajar conmigo**
-- ¿Tienes una agencia? [Envíame el brief](https://iqvmedia.com/contacto/) y te mando el presupuesto en 48 h laborables.
-- ¿Quieres resolver una duda técnica o ver dónde te ahorra tiempo la IA? [Consultoría de 60 minutos](URL-CONSULTORIA), 90 € + IVA.
+- ¿Tienes una agencia? [Envíame el brief](https://iqvmedia.com/contacto/ "Envíame el brief") y te mando el presupuesto en 48 h laborables.
+- ¿Quieres resolver una duda técnica o ver dónde te ahorra tiempo la IA? [Consultoría de 60 minutos](https://iqvmedia.com/consultoria-tecnica/ "Consultoría de 60 minutos"), 90 € + IVA.
   
-[LinkedIn](https://linkedin.com/in/ivanquintas) · [iqvmedia.com](https://iqvmedia.com) · Madrid
+[LinkedIn](https://linkedin.com/in/ivanquintas "LinkedIn") · [iqvmedia.com](https://iqvmedia.com "Web") · Madrid
