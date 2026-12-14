@@ -1,13 +1,22 @@
 ### Hola, soy Iván Quintas
 
-Socio técnico white-label para agencias. Desarrollo web, SEO técnico y automatización con n8n, desde Madrid.
+Desarrollador desde 2001. Ayudo a agencias y equipos a meter la IA en su trabajo diario: agentes, automatizaciones con n8n y modelos locales cuando los datos no pueden salir de casa.
+
+La IA hace de junior rápido; yo hago de senior: reviso, decido y respondo del resultado.
+
+**IA aplicada (código abierto)**
+- [claude-harness-iqvmedia](https://github.com/ivanqv/claude-harness-iqvmedia): plugin para Claude Code. Reduce el contexto fijo por sesión entre un 55 y un 76 % en proyectos reales, verifica al terminar y bloquea secretos.
+- [Forja Secrets Audit](https://github.com/ivanqv/Forja-Secrets-Audit): encuentra claves filtradas en proyectos hechos con IA, en el repo y en la web publicada.
+- [Forja WP Audit](https://github.com/ivanqv/Forja-WP-Audit): detecta imágenes duplicadas o rotas en WordPress.
 
 **Productos propios**
-- [seenAI](https://seenai.io): mide si las IA mencionan y citan tu marca
-- [ForjaCMS](https://forjacms.com): CMS para webs estáticas
+- [seenAI](https://seenai.io): mide si las IA mencionan y citan tu marca.
+- [Maquetum](https://maquetum.com): informes para clientes de agencia, listos para enviar.
+- [ForjaCMS](https://forjacms.com): CMS para webs estáticas.
 
-**Código abierto**
-- [Forja WP Audit](https://github.com/ivanqv/Forja-WP-Audit): imágenes duplicadas o rotas en WordPress
-- [Forja Secrets Audit](https://github.com/ivanqv/Forja-Secrets-Audit): claves filtradas en proyectos hechos con IA
 
-¿Tienes una agencia? [Envíame el brief](https://iqvmedia.com/contacto/) y recibes el presupuesto en 48 h laborables.
+**Cómo trabajar conmigo**
+- ¿Tienes una agencia? [Envíame el brief](https://iqvmedia.com/contacto/) y te mando el presupuesto en 48 h laborables.
+- ¿Quieres resolver una duda técnica o ver dónde te ahorra tiempo la IA? [Consultoría de 60 minutos](URL-CONSULTORIA), 90 € + IVA.
+  
+[LinkedIn](https://linkedin.com/in/ivanquintas) · [iqvmedia.com](https://iqvmedia.com) · Madrid
